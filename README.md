@@ -1,5 +1,7 @@
 # Digital Sociology of the Manosphere and Stoicism on YouTube
 
+**Live report:** https://javierechube14.github.io/youtube-manosphere-digital-sociology/
+
 **An exploratory computational sociology project examining online masculinity, contemporary Stoicism, audience engagement, emotional polarity, and external monetization links on YouTube.**
 
 **Author:** Javier Echube Bestue  
